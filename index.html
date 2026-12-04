@@ -7,61 +7,81 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-    
+
       gtag('config', 'G-3GETFS0DE0');
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Music</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <meta name="description" content="Music and video from John Brilla — SoundCloud, Bandcamp, Vimeo and YouTube.">
+    <title>Music · John Brilla</title>
+    <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-    
-    <style>
-      .bg {
-        background-image: url("images/cpark-00.jpg");
-        background-size: cover;
-      }
-      .roboto-regular {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-      
-    </style>
-    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
   </head>
-  <body class="bg roboto-regular">
-    <div class="container-fluid relative">
-      <div class="p-3 mb-2 text-white">
-          <h1>Music</h1>
+  <body class="min-h-screen bg-emerald-950 font-sans text-white antialiased">
+    <div class="relative min-h-screen bg-[url('images/cpark-00.jpg')] bg-cover bg-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-emerald-950/80 via-teal-950/60 to-sky-950/80" aria-hidden="true"></div>
 
-          <ul class="list-group list-group-flush">
-              <li class="list-group-item bg-dark"><a href="https://soundcloud.com/jbcool17" target="_blank" class="link-info">Sound Cloud</a></li>
-              <li class="list-group-item bg-dark"><a href="https://johnbrilla.bandcamp.com" target="_blank" class="link-info">Band Camp</a></li>
-              <li class="list-group-item bg-dark"><a href="https://campground.bandcamp.com/music"" target="_blank" class="link-info">Camp Ground</a></li>
+      <main class="relative mx-auto max-w-2xl px-5 py-12 sm:py-16">
+        <section class="rounded-2xl border border-emerald-300/20 bg-emerald-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Listen</p>
+          <h1 class="mt-1 font-display text-5xl leading-none text-white">Music</h1>
+
+          <ul class="mt-6 divide-y divide-emerald-300/10">
+            <li>
+              <a href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
+                SoundCloud
+                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
+                Bandcamp
+                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://campground.bandcamp.com/music" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
+                Camp Ground
+                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
           </ul>
-      </div>
-      <div class="p-3 mb-2 text-white">
-          <h1>Video</h1>
+        </section>
 
-          <ul class="list-group list-group-flush">
-            <li class="list-group-item bg-dark"><a href="https://vimeo.com/user5958233" target="_blank" class="link-info">Vimeo</a></li>
-            <li class="list-group-item bg-dark"><a href="https://www.youtube.com/@distractionsofnight" target="_blank" class="link-info">Youtube</a></li>
+        <section class="mt-6 rounded-2xl border border-emerald-300/20 bg-emerald-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Watch</p>
+          <h1 class="mt-1 font-display text-5xl leading-none text-white">Video</h1>
+
+          <ul class="mt-6 divide-y divide-emerald-300/10">
+            <li>
+              <a href="https://vimeo.com/user5958233" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
+                Vimeo
+                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
+                YouTube
+                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
           </ul>
-      </div>
+        </section>
 
-      
-      <p><a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" class="link-info">BlueSky</a></p>
-      <p><a href="https://www.instagram.com/distractionsofnight/" target="_blank" class="link-info">Instragram</a></p>
-      <p><a class="twitter-timeline" href="https://twitter.com/DistractoNox?ref_src=twsrc%5Etfw">Tweets by DistractoNox</a></p>
-      <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        <section class="mt-6 rounded-2xl border border-emerald-300/20 bg-emerald-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Elsewhere</p>
+          <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+            <li>
+              <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">BlueSky</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">Instagram</a>
+            </li>
+          </ul>
+        </section>
+      </main>
     </div>
-    
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-
   </body>
 </html>

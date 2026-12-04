@@ -1,0 +1,9 @@
+/* Tailwind v4 source for jbcool17.github.io.
+   Build: `npm run build` (src/styles.css -> styles.css).
+   Never edit the built styles.css directly. */
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "New Amsterdam", "Roboto", ui-sans-serif, sans-serif;
+}
