@@ -12,77 +12,83 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Music and video from John Brilla — SoundCloud, Bandcamp, Vimeo and YouTube.">
-    <title>Music · John Brilla</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Music and moving images by John Brilla.">
+    <meta name="theme-color" content="#f2eee6">
+    <title>John Brilla — Music &amp; Moving Images</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="direction.css">
   </head>
-  <body class="min-h-screen bg-neutral-950 font-sans text-white antialiased">
-    <div class="relative min-h-screen bg-neutral-950">
-      <div class="absolute inset-0 bg-[url('images/cpark-00.jpg')] bg-cover bg-center grayscale" aria-hidden="true"></div>
-      <div class="absolute inset-0 bg-gradient-to-b from-black/75 via-neutral-950/55 to-black/75" aria-hidden="true"></div>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="John Brilla, home"><span class="wordmark-mark">JB</span><span>John Brilla<br><small>Sound &amp; moving image</small></span></a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#listen">Listen</a>
+        <a href="#watch">Watch</a>
+        <a href="#elsewhere">Elsewhere <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-      <main class="relative mx-auto max-w-2xl px-5 py-12 sm:py-16">
-        <section class="rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Listen</p>
-          <h1 class="mt-1 font-display text-5xl leading-none text-white">Music</h1>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Independent music &amp; film</p>
+          <h1 id="hero-title">John<br><em>Brilla.</em></h1>
+          <p class="hero-intro">Music and moving images, gathered in one place.</p>
+          <a class="round-link" href="#listen"><span>Explore the work</span><span class="round-arrow" aria-hidden="true">↓</span></a>
+          <p class="hero-index">A small collection of sounds &amp; scenes <span>— 01 / ∞</span></p>
+        </div>
+        <figure class="hero-image">
+          <img src="images/cpark-00.jpg" alt="A landscape photograph from John Brilla's collection">
+          <figcaption><span>Sound, image, atmosphere</span><span>J.B. / FIELD NOTES</span></figcaption>
+          <span class="image-stamp" aria-hidden="true">PLAY<br>LOUD</span>
+        </figure>
+      </section>
 
-          <ul class="mt-6 divide-y divide-white/10">
-            <li>
-              <a href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                SoundCloud
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Bandcamp
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://campground.bandcamp.com/music" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Camp Ground
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-          </ul>
-        </section>
+      <div class="ticker" aria-label="Music, moving images, and other things worth sharing">
+        <div class="ticker-track" aria-hidden="true"><span>Music for the curious</span><i>✳</i><span>Moving images</span><i>✳</i><span>Independent by nature</span><i>✳</i><span>Music for the curious</span><i>✳</i><span>Moving images</span><i>✳</i><span>Independent by nature</span><i>✳</i></div>
+      </div>
 
-        <section class="mt-6 rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Watch</p>
-          <h1 class="mt-1 font-display text-5xl leading-none text-white">Video</h1>
+      <section class="link-section" id="listen" aria-labelledby="listen-title">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Press play</p>
+          <h2 id="listen-title">Listen<span class="heading-period">.</span></h2>
+          <p>Find the music on your platform of choice.</p>
+        </div>
+        <div class="link-list">
+          <a class="destination" href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener noreferrer"><span class="destination-number">01</span><span class="destination-name">SoundCloud</span><span class="destination-type">Tracks &amp; mixes</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
+          <a class="destination" href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener noreferrer"><span class="destination-number">02</span><span class="destination-name">John Brilla</span><span class="destination-type">Bandcamp</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
+          <a class="destination" href="https://campground.bandcamp.com/music" target="_blank" rel="noopener noreferrer"><span class="destination-number">03</span><span class="destination-name">Camp Ground</span><span class="destination-type">Bandcamp</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
 
-          <ul class="mt-6 divide-y divide-white/10">
-            <li>
-              <a href="https://vimeo.com/user5958233" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Vimeo
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                YouTube
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-          </ul>
-        </section>
+      <section class="link-section watch-section" id="watch" aria-labelledby="watch-title">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Set the scene</p>
+          <h2 id="watch-title">Watch<span class="heading-period">.</span></h2>
+          <p>Films, clips, and things in motion.</p>
+        </div>
+        <div class="link-list">
+          <a class="destination" href="https://vimeo.com/user5958233" target="_blank" rel="noopener noreferrer"><span class="destination-number">04</span><span class="destination-name">Vimeo</span><span class="destination-type">Films &amp; video</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
+          <a class="destination" href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener noreferrer"><span class="destination-number">05</span><span class="destination-name">YouTube</span><span class="destination-type">Distractions of Night</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
 
-        <section class="mt-6 rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Elsewhere</p>
-          <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-            <li>
-              <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">BlueSky</a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">Instagram</a>
-            </li>
-          </ul>
-        </section>
-      </main>
-    </div>
+      <section class="social-panel" id="elsewhere" aria-labelledby="elsewhere-title">
+        <div>
+          <p class="eyebrow">03 / Keep in touch</p>
+          <h2 id="elsewhere-title">Elsewhere<span class="heading-period">.</span></h2>
+        </div>
+        <div class="social-links">
+          <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="social-doodle" aria-hidden="true">✳</span>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="footer-mark" href="#top">JB</a><span>Thanks for stopping by.</span><a href="#top">Back to top ↑</a></footer>
   </body>
 </html>
