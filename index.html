@@ -23,65 +23,43 @@
   <body>
     <div class="page-backdrop" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="topbar">
-      <a class="wordmark" href="#top" aria-label="Home"><span class="wordmark-mark" aria-hidden="true">✳</span><span>Sound<br><small>Music &amp; film</small></span></a>
-      <nav class="topnav" aria-label="Main navigation">
-        <a href="#listen">Listen</a>
-        <a href="#watch">Watch</a>
-        <a href="#social-links" aria-label="Social links">Social <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
 
     <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Independent music &amp; film</p>
-          <h1 id="hero-title">Sound<br><em>&amp; vision.</em></h1>
-          <p class="hero-intro">Music and moving images, gathered in one place.</p>
-          <a class="round-link" href="#listen"><span>Explore the work</span><span class="round-arrow" aria-hidden="true">↓</span></a>
-          <p class="hero-index">A small collection of sounds &amp; scenes <span>— 01 / ∞</span></p>
-        </div>
-      </section>
+      <div class="panels">
+        <section class="panel" id="listen" aria-labelledby="listen-title">
+          <div class="panel-heading">
+            <span class="panel-index">01</span>
+            <p class="panel-kicker">Press play</p>
+            <h1 id="listen-title">Listen</h1>
+          </div>
+          <div class="panel-links">
+            <a href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener noreferrer"><span>SoundCloud</span><span class="link-note">Tracks &amp; mixes</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener noreferrer"><span>Bandcamp</span><span class="link-note">Albums &amp; releases</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://campground.bandcamp.com/music" target="_blank" rel="noopener noreferrer"><span>Camp Ground</span><span class="link-note">Bandcamp</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </section>
 
-      <div class="ticker" aria-label="Music, moving images, and other things worth sharing">
-        <div class="ticker-track" aria-hidden="true"><span>Music for the curious</span><i>✳</i><span>Moving images</span><i>✳</i><span>Independent by nature</span><i>✳</i><span>Music for the curious</span><i>✳</i><span>Moving images</span><i>✳</i><span>Independent by nature</span><i>✳</i></div>
+        <section class="panel" id="watch" aria-labelledby="watch-title">
+          <div class="panel-heading">
+            <span class="panel-index">02</span>
+            <p class="panel-kicker">Set the scene</p>
+            <h2 id="watch-title">Watch</h2>
+          </div>
+          <div class="panel-links">
+            <a href="https://vimeo.com/user5958233" target="_blank" rel="noopener noreferrer"><span>Vimeo</span><span class="link-note">Films &amp; video</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener noreferrer"><span>YouTube</span><span class="link-note">Distractions of Night</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </section>
       </div>
 
-      <section class="link-section" id="listen" aria-labelledby="listen-title">
-        <div class="section-heading">
-          <p class="eyebrow">01 / Press play</p>
-          <h2 id="listen-title">Listen<span class="heading-period">.</span></h2>
-          <p>Find the music on your platform of choice.</p>
-        </div>
-        <div class="link-list">
-          <a class="destination" href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener noreferrer"><span class="destination-number">01</span><span class="destination-name">SoundCloud</span><span class="destination-type">Tracks &amp; mixes</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
-          <a class="destination" href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener noreferrer"><span class="destination-number">02</span><span class="destination-name">Bandcamp</span><span class="destination-type">Albums &amp; releases</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
-          <a class="destination" href="https://campground.bandcamp.com/music" target="_blank" rel="noopener noreferrer"><span class="destination-number">03</span><span class="destination-name">Camp Ground</span><span class="destination-type">Bandcamp</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <section class="link-section watch-section" id="watch" aria-labelledby="watch-title">
-        <div class="section-heading">
-          <p class="eyebrow">02 / Set the scene</p>
-          <h2 id="watch-title">Watch<span class="heading-period">.</span></h2>
-          <p>Films, clips, and things in motion.</p>
-        </div>
-        <div class="link-list">
-          <a class="destination" href="https://vimeo.com/user5958233" target="_blank" rel="noopener noreferrer"><span class="destination-number">04</span><span class="destination-name">Vimeo</span><span class="destination-type">Films &amp; video</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
-          <a class="destination" href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener noreferrer"><span class="destination-number">05</span><span class="destination-name">YouTube</span><span class="destination-type">Distractions of Night</span><span class="destination-arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <nav class="social-panel" id="social-links" aria-label="Social links">
-        <a class="social-icon" href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+      <nav class="social-icons" aria-label="Social links">
+        <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
         </a>
-        <a class="social-icon" href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.8" r="1.1"/></svg>
         </a>
       </nav>
     </main>
-
-    <footer class="footer"><span class="footer-mark" aria-hidden="true">✳</span><span>Thanks for stopping by.</span><a href="#top">Back to top ↑</a></footer>
   </body>
 </html>
