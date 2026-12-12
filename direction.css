@@ -12,7 +12,9 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-weight: 300; }
+body { position: relative; isolation: isolate; margin: 0; background: transparent; color: var(--ink); font-family: var(--body); font-weight: 300; }
+.page-backdrop { position: fixed; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(180deg, rgba(8, 20, 21, .72), rgba(8, 20, 21, .9) 48%, rgba(8, 20, 21, .97)), url("images/cpark-00.jpg") center / cover no-repeat; }
+body > *:not(.page-backdrop) { position: relative; z-index: 1; }
 a { color: inherit; }
 .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 5; padding: .8rem 1rem; background: var(--ink); color: var(--paper); }
 .skip-link:focus { top: 1rem; }
@@ -24,8 +26,8 @@ a { color: inherit; }
 .topnav a { text-decoration: none; transition: color .2s ease; }
 .topnav a:hover, .social-icon:hover { color: var(--blue); }
 main { max-width: 1280px; margin: auto; padding: 0 clamp(1.25rem, 6vw, 6rem); }
-.hero { min-height: 640px; padding: 76px 0 80px; display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: clamp(2rem, 7vw, 7rem); }
-.hero-copy { position: relative; z-index: 1; }
+.hero { min-height: 640px; padding: 76px 0 80px; display: grid; grid-template-columns: 1fr; align-items: center; gap: clamp(2rem, 7vw, 7rem); }
+.hero-copy { position: relative; z-index: 1; max-width: 780px; }
 .eyebrow { display: flex; align-items: center; gap: .55rem; text-transform: uppercase; letter-spacing: .13em; font-size: .66rem; font-weight: 500; }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 h1, h2, p, figure { margin-top: 0; }
