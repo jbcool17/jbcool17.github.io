@@ -12,77 +12,54 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Music and video from John Brilla — SoundCloud, Bandcamp, Vimeo and YouTube.">
-    <title>Music · John Brilla</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Music and moving images.">
+    <meta name="theme-color" content="#0b191a">
+    <title>Music &amp; Moving Images</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="direction.css">
   </head>
-  <body class="min-h-screen bg-neutral-950 font-sans text-white antialiased">
-    <div class="relative min-h-screen bg-neutral-950">
-      <div class="absolute inset-0 bg-[url('images/cpark-00.jpg')] bg-cover bg-center grayscale" aria-hidden="true"></div>
-      <div class="absolute inset-0 bg-gradient-to-b from-black/75 via-neutral-950/55 to-black/75" aria-hidden="true"></div>
+  <body>
+    <div class="page-backdrop" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <main class="relative mx-auto max-w-2xl px-5 py-12 sm:py-16">
-        <section class="rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Listen</p>
-          <h1 class="mt-1 font-display text-5xl leading-none text-white">Music</h1>
-
-          <ul class="mt-6 divide-y divide-white/10">
-            <li>
-              <a href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                SoundCloud
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Bandcamp
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://campground.bandcamp.com/music" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Camp Ground
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-          </ul>
+    <main id="main">
+      <div class="panels">
+        <section class="panel" id="listen" aria-labelledby="listen-title">
+          <div class="panel-heading">
+            <span class="panel-index">01</span>
+            <p class="panel-kicker">Press play</p>
+            <h1 id="listen-title">Listen</h1>
+          </div>
+          <div class="panel-links">
+            <a href="https://soundcloud.com/jbcool17" target="_blank" rel="noopener noreferrer"><span>SoundCloud</span><span class="link-note">Tracks &amp; mixes</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://johnbrilla.bandcamp.com" target="_blank" rel="noopener noreferrer"><span>Bandcamp</span><span class="link-note">Albums &amp; releases</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://campground.bandcamp.com/music" target="_blank" rel="noopener noreferrer"><span>Camp Ground</span><span class="link-note">Bandcamp</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+          </div>
         </section>
 
-        <section class="mt-6 rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Watch</p>
-          <h1 class="mt-1 font-display text-5xl leading-none text-white">Video</h1>
-
-          <ul class="mt-6 divide-y divide-white/10">
-            <li>
-              <a href="https://vimeo.com/user5958233" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                Vimeo
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener" class="group flex items-center justify-between gap-4 py-3 text-lg text-emerald-200 transition hover:text-emerald-100">
-                YouTube
-                <span class="text-sky-300 transition group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-              </a>
-            </li>
-          </ul>
+        <section class="panel" id="watch" aria-labelledby="watch-title">
+          <div class="panel-heading">
+            <span class="panel-index">02</span>
+            <p class="panel-kicker">Set the scene</p>
+            <h2 id="watch-title">Watch</h2>
+          </div>
+          <div class="panel-links">
+            <a href="https://vimeo.com/user5958233" target="_blank" rel="noopener noreferrer"><span>Vimeo</span><span class="link-note">Films &amp; video</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/@distractionsofnight" target="_blank" rel="noopener noreferrer"><span>YouTube</span><span class="link-note">Distractions of Night</span><span class="panel-arrow" aria-hidden="true">↗</span></a>
+          </div>
         </section>
+      </div>
 
-        <section class="mt-6 rounded-2xl border border-white/10 bg-neutral-950/60 p-6 shadow-xl backdrop-blur-md sm:p-8">
-          <p class="text-xs font-medium uppercase tracking-[0.2em] text-teal-300">Elsewhere</p>
-          <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-            <li>
-              <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">BlueSky</a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener" class="text-lg text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition hover:text-sky-200 hover:decoration-sky-200">Instagram</a>
-            </li>
-          </ul>
-        </section>
-      </main>
-    </div>
+      <nav class="social-icons" aria-label="Social links">
+        <a href="https://bsky.app/profile/jaykilla.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
+        </a>
+        <a href="https://www.instagram.com/distractionsofnight/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.8" r="1.1"/></svg>
+        </a>
+      </nav>
+    </main>
   </body>
 </html>
